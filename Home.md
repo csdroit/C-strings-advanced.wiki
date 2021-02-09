@@ -1,0 +1,2 @@
+Welcome to the C-strings-advanced wiki!
+In this repository you can find the most complex thinks related to C++ strings like : input a line of strings, removing spaces from strings, removing daplicated characters from a string, ... That can be useful to your code.
